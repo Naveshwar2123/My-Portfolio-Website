@@ -1,0 +1,27 @@
+{
+  "name": "Naveshwar Pathak - Portfolio",
+  "short_name": "NP Portfolio",
+  "description": "Full Stack Developer & UI/UX Designer - Personal Portfolio",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0c29",
+  "theme_color": "#4b0082",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "personal", "developer"],
+  "lang": "en",
+  "dir": "ltr"
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  
+  <script>
+      let name = 'jhoin';
+        console.log(`my name is ${name}`);
+        localStorage.setItem('My name', name);
+        localStorage.setItem('myage', 20)
+        console.log(localStorage.getItem('myage'))
+
+        const hobbies = ["bakwas","ghumna","Attendance mark karvana"]
+        localStorage.setItem("myArr",JSON.stringify(hobbies));
+  </script>
+</body>
+</html>

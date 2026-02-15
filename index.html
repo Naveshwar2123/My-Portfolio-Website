@@ -1,0 +1,1465 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Naveshwar Pathak</title>
+
+  <!-- PWA Meta Tags -->
+  <meta name="description" content="Naveshwar Pathak - Full Stack Developer & UI/UX Designer Portfolio" />
+  <meta name="theme-color" content="#4b0082" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="NP Portfolio" />
+
+  <!-- Favicon & Icons -->
+  <link rel="icon" type="image/png" href="icon-192.png" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json" />
+
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <!-- Atropos CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.css" />
+  <!-- Vanilla Tilt -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.2/vanilla-tilt.min.js"></script>
+
+  <!-- EmailJS Library -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <!-- Atropos JS -->
+  <script src="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <!-- Lenis -->
+  <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+  <!-- ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+</head>
+
+<body>
+  <!-- INTRO VIDEO OVERLAY -->
+  <div class="intro-video-overlay" id="introVideoOverlay">
+    <video class="intro-video" id="introVideo" playsinline>
+      <source src="My-name-video.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <audio id="introAudio" src="intro-audio.mp3.mpeg" preload="auto"></audio>
+    <button id="skipIntroBtn">Skip Intro >>></button>
+  </div>
+
+  <!-- Particle Background -->
+  <div id="particles-js"></div>
+
+  <!-- MAIN CONTENT -->
+  <div class="main-content" id="mainContent">
+    <!-- FIXED HEADER -->
+    <header>
+      <a href="#" class="logo-link" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="icon-192.png" alt="NP Logo" style="height: 40px; width: 40px; border-radius: 8px;" />
+        <h2>Portfolio</h2>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#About-me">About</a></li>
+          <li><a href="#my-skills">Skills</a></li>
+          <li><a href="#my-projects">Projects</a></li>
+          <li><a href="#my-contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-img-container">
+        <!-- Atropos Wrapper -->
+        <div class="atropos my-atropos">
+          <div class="atropos-scale">
+            <div class="atropos-rotate">
+              <div class="atropos-inner">
+                <!-- Atropos requires an inner container, but we want our rings to be free layers -->
+                <!-- Custom setup to keep structure valid but ensure 3D effect -->
+                <div class="atropos-content">
+                  <div class="orbit-center-glow" data-atropos-offset="-5"></div>
+                  <!-- Radar Sweep Effect -->
+                  <div class="ring-radar" data-atropos-offset="-2"></div>
+
+                  <div class="orbit-ring ring-1" data-atropos-offset="0">
+                    <div class="planet"></div>
+                  </div>
+                  <div class="orbit-ring ring-2" data-atropos-offset="2">
+                    <div class="planet-2"></div>
+                  </div>
+                  <div class="orbit-ring ring-3" data-atropos-offset="5"></div>
+                  <img src="photo.jpg" alt="Naveshwar Pathak" class="hero-image" data-atropos-offset="10" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <h1>Hi, I'm <span>Naveshwar Pathak</span></h1>
+      <h3>Full Stack Developer & UI/UX Designer</h3>
+      <p>I turn ideas into digital experiences that actually feel good to use.</p>
+      <div class="buttons">
+        <button class="btn btn-primary" onclick="scrollToSection('my-projects')">View My Work</button>
+        <button class="btn btn-outline" onclick="scrollToSection('my-contact')">Get In Touch</button>
+        <a href="Naveshwar_Pathak_Resume(New).docx" download="Naveshwar_Pathak_Resume.pdf" class="btn btn-outline"
+          style="text-decoration: none;">Download Resume</a>
+      </div>
+    </section>
+
+    <!-- SECTION DIVIDER -->
+    <div class="section-divider"></div>
+
+    <!-- ABOUT -->
+    <section id="About-me">
+      <div class="about-title">
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-content">
+        <div class="about-left">
+          <div class="about-image-container">
+            <img src="photo.jpg" alt="Profile Photo" class="about-image" />
+          </div>
+          <h3>My Journey</h3>
+          <p>As a full-stack developer, I'm passionate about creating beautiful, functional digital experiences.</p>
+          <p>I'm constantly learning new technologies and refining my craft to deliver better solutions.</p>
+          <div class="stats">
+            <div class="stat-box">
+              <h2>5+</h2>
+              <p>Projects</p>
+            </div>
+            <div class="stat-box">
+              <h2>Active</h2>
+              <p>Learner</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-right timeline">
+          <div class="qualification">
+            <h4><span>2023</span> • Class 12</h4>
+            <p>Nachiketa Higher Secondary School, Jabalpur (M.P)</p>
+            <p>Scored: 75%</p>
+          </div>
+          <div class="qualification">
+            <h4><span>2022</span> • Class 11</h4>
+            <p>Nachiketa Higher Secondary School, Jabalpur (M.P)</p>
+            <p>Scored: 72%</p>
+          </div>
+          <div class="qualification">
+            <h4><span>2021</span> • Class 10</h4>
+            <p>Nachiketa Higher Secondary School, Jabalpur (M.P)</p>
+            <p>Scored: 70%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION DIVIDER -->
+    <div class="section-divider"></div>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="skills-title" id="my-skills">
+        <h2>My <span>Skills</span></h2>
+      </div>
+      <div class="skills-marquee" data-aos="fade-up">
+        <div class="marquee-track">
+          <!-- ORIGINAL SET -->
+          <!-- HTML -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-html5 skill-icon"></i>
+            <div class="skill-name">HTML5</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- CSS -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-css3-alt skill-icon"></i>
+            <div class="skill-name">CSS3</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- JavaScript -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-js skill-icon"></i>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- React -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-react skill-icon"></i>
+            <div class="skill-name">React</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Node.js -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-node skill-icon"></i>
+            <div class="skill-name">Node.js</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- MongoDB (NEW) -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fas fa-database skill-icon"></i>
+            <div class="skill-name">MongoDB</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- MySQL (NEW) -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fas fa-server skill-icon"></i>
+            <div class="skill-name">MySQL</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Figma (NEW) -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-figma skill-icon"></i>
+            <div class="skill-name">Figma</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Python -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-python skill-icon"></i>
+            <div class="skill-name">Python</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Java -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-java skill-icon" style="font-weight: bold;">J</i>
+            <div class="skill-name">Java</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Git -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-git-alt skill-icon"></i>
+            <div class="skill-name">Git</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+
+          <!-- DUPLICATE SET FOR INFINITE LOOP -->
+          <!-- HTML -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-html5 skill-icon"></i>
+            <div class="skill-name">HTML5</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- CSS -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-css3-alt skill-icon"></i>
+            <div class="skill-name">CSS3</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- JavaScript -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-js skill-icon"></i>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- React -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-react skill-icon"></i>
+            <div class="skill-name">React</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Node.js -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-node skill-icon"></i>
+            <div class="skill-name">Node.js</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- MongoDB (NEW) -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fas fa-database skill-icon"></i>
+            <div class="skill-name">MongoDB</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- MySQL (NEW) -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fas fa-server skill-icon"></i>
+            <div class="skill-name">MySQL</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Figma (NEW) -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-figma skill-icon"></i>
+            <div class="skill-name">Figma</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Python -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-python skill-icon"></i>
+            <div class="skill-name">Python</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Java -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-java skill-icon" style="font-weight: bold;">J</i>
+            <div class="skill-name">Java</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+          <!-- Git -->
+          <div class="skill-card" data-tilt data-tilt-max="15" data-tilt-speed="400" data-tilt-glare
+            data-tilt-max-glare="0.5">
+            <i class="fab fa-git-alt skill-icon"></i>
+            <div class="skill-name">Git</div>
+            <div class="skill-progress-container">
+              <div class="skill-progress-bar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION DIVIDER -->
+    <div class="section-divider"></div>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="my-projects">
+      <h1>My Projects</h1>
+      <p>Here are some of the projects I've worked on recently.</p>
+      <div class="project-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <img src="project-1.png" alt="E-Commerce Platform" />
+          <span class="featured">Featured</span>
+          <h3>Movie Streaming App</h3>
+          <p>Full-stack movie streaming platform inspired by popular services.</p>
+          <div class="tech-stack">
+            <span>Html</span><span>Css</span><span>Javascript</span>
+          </div>
+          <div class="buttons">
+            <a href="https://naveshwar2123.github.io/NetFlix-Clone/" target="_blank">Live Demo</a>
+            <a href="https://github.com/Naveshwar2123/NetFlix-Clone/blob/main/index.html" target="_blank">View Code</a>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="project-card">
+          <img src="project-7.png" alt="Task Management App" />
+          <h3>Sattvik Zaika</h3>
+          <p>A digital restaurant menu card that displays food items in a clean, user-friendly layout, replacing
+            traditional paper menus.</p>
+          <div class="tech-stack">
+            <span>Html</span><span>CSS3</span><span>javascript</span>
+          </div>
+          <div class="buttons">
+            <a href="https://naveshwar2123.github.io/Sattvik-Zaika/" target="_blank">Live Demo</a>
+            <a href="https://github.com/Naveshwar2123/Sattvik-Zaika/blob/main/index.html" target="_blank">View Code</a>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="project-card">
+          <img src="project-8.png" alt="Weather Dashboard" />
+          <h3>Navibudget+</h3>
+          <p>A personal finance web app that helps users track monthly and yearly income and manage expenses in a
+            structured way.</p>
+          <div class="tech-stack">
+            <span>React</span><span>API</span><span>CSS</span>
+          </div>
+          <div class="buttons">
+            <a href="https://navibudgetplus.vercel.app/" target="_blank">Live Demo</a>
+            <a href="https://github.com/Naveshwar2123/navibudgetplus/blob/main/index.html" target="_blank">View Code</a>
+          </div>
+        </div>
+      </div>
+      <button class="view-all" id="viewAllBtn">View All Projects →</button>
+    </section>
+
+    <!-- Projects Modal/Overlay Moved to Bottom -->
+
+    <!-- SECTION DIVIDER -->
+    <div class="section-divider"></div>
+
+    <!-- CONTACT -->
+    <div class="container" id="my-contact">
+      <h1 class="title">Get In <span>Touch</span></h1>
+      <p class="subtitle">Have a project in mind or just want to say hello? I'd love to hear from you!</p>
+      <div class="form-section">
+        <div class="left-panel">
+          <h2>Let's Connect</h2>
+          <p>Open to internships, projects, and mentorship opportunities.</p>
+          <div class="email">📧 navipathak27@gmail.com</div>
+          <div class="quick-response">
+            <p>💬 Typically responds within 24 hours</p>
+          </div>
+        </div>
+
+        <div class="right-panel">
+
+          <form id="contactForm" method="POST" name="google-sheet">
+            <input type="text" id="name" name="name" placeholder="Your Name" required />
+            <input type="email" id="email" name="email" placeholder="Your Email" required />
+            <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+            <input type="submit" class="submit-btn" id="submitBtn" value="Send Message">
+          </form>
+          <div class="form-message" id="formMessage"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Javascript Form google sheet -->
+    <!-- Google Sheet Form Handle -->
+
+    <!-- Thank You Message -->
+    <div class="form-message success" id="thankYouMessage" style="display:none;">
+      ✅ Thank you for contacting. Your message has been sent.
+    </div>
+
+
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <!-- Google sheet script -->
+    <script>
+      const scriptURL = "https://script.google.com/macros/s/AKfycbyIeHBBUN4lhq033Zm0m8WXeRoE87j4lVG50aJeKYIGBlqS_hUq--pvX4ICdb0LzspC/exec";
+      const form = document.getElementById("contactForm");
+      const thankYou = document.getElementById("thankYouMessage");
+
+      function celebrate() {
+        confetti({
+          particleCount: 150,
+          spread: 90,
+          origin: { y: 0.6 }
+        });
+      }
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        fetch(scriptURL, {
+          method: "POST",
+          body: new FormData(form)
+        })
+          .then(() => {
+            form.reset();
+
+            // Show message
+            thankYou.style.display = "block";
+
+            // Fire confetti
+            celebrate();
+
+            setTimeout(() => {
+              thankYou.style.display = "none";
+            }, 5000);
+          })
+          .catch(err => {
+            console.error("Submit failed:", err);
+            alert("Something went wrong.");
+          });
+      });
+    </script>
+
+
+    <script>
+
+      // ------------------ Contact Form with EmailJS ------------------
+      const contactForm = document.getElementById("contactForm");
+      const submitBtn = document.getElementById("submitBtn");
+      const formMessage = document.getElementById("formMessage");
+
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        // Disable button and show loading
+        submitBtn.disabled = true;
+        submitBtn.classList.add('loading');
+        submitBtn.textContent = 'Sending...';
+        formMessage.style.display = 'none';
+
+        // Send email using EmailJS
+        emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, contactForm)
+          .then((response) => {
+            console.log('SUCCESS!', response.status, response.text);
+
+            // Show success message
+            formMessage.className = 'form-message success';
+            formMessage.textContent = '✓ Message sent successfully! I\'ll get back to you soon.';
+            formMessage.style.display = 'block';
+
+            // Reset form
+            contactForm.reset();
+
+            // Re-enable button
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('loading');
+            submitBtn.textContent = 'Send Message';
+
+            // Hide message after 5 seconds
+            setTimeout(() => {
+              formMessage.style.display = 'none';
+            }, 5000);
+          })
+          .catch((error) => {
+            console.error('FAILED...', error);
+
+            // // Show error message
+            // formMessage.className = 'form-message error';
+            // formMessage.textContent = '✗ Failed to send message. Please try again or email directly.';
+            // formMessage.style.display = 'block';
+
+            // Re-enable button
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('loading');
+            submitBtn.textContent = 'Send Message';
+          });
+      });
+    </script>
+
+    <!-- SECTION DIVIDER -->
+    <div class="section-divider"></div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+      <div class="about">
+        <h3>About</h3>
+        <p>Passionate full-stack developer creating impactful digital solutions with clean design and efficient code.
+        </p>
+      </div>
+
+      <div class="get-in-touch">
+        <h3>Get In Touch</h3>
+        <p>Email: <a href="mailto:navipathak27@gmail.com">navipathak27@gmail.0com</a></p>
+        <p>Location: 🌍 India</p>
+        <p>Available for Freelance Projects</p>
+      </div>
+
+      <div class="socials">
+        <h3>Follow Me</h3>
+        <p>
+          <a href="https://www.linkedin.com/in/naveshwar-pathak-0566bb363/" target="_blank">LinkedIn</a> |
+          <a href="https://github.com/Naveshwar2123" target="_blank">GitHub</a>
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Naveshwar Pathak. All Rights Reserved.</p>
+    </footer>
+  </div>
+
+  <!-- Projects Modal/Overlay Moved to Bottom -->
+  <div class="projects-overlay" id="projectsOverlay">
+    <div class="projects-modal">
+      <button class="close-modal" id="closeModal">×</button>
+      <h2>All My Projects</h2>
+      <div class="all-projects-grid">
+        <div class="project-card">
+          <img src="project-4.png" alt="Project 1" />
+          <span class="featured">Featured</span>
+          <h3>Employee Record Table</h3>
+          <p>A web application that allows employees to submit their details through a form, display records in a table,
+            and store data using local storage.</p>
+          <div class="tech-stack">
+            <span>HTML</span><span>CSS</span><span>Express.js</span><span>JavaScript</span>
+          </div>
+          <div class="buttons">
+            <a href="https://naveshwar2123.github.io/Employee-Table-Record/" target="_blank">Live Demo</a>
+            <a href="#" target="_blank">View Code</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="project-5.png" alt="Project 2" />
+          <h3>E-Commerce Marketplace</h3>
+          <p>A responsive e-commerce layout focusing on product display and user interface.</p>
+          <div class="tech-stack">
+            <span>HTML</span><span>CSS3</span>
+          </div>
+          <div class="buttons">
+            <a href="https://naveshwar2123.github.io/Amazon-clone/" target="_blank">Live Demo</a>
+            <a href="https://github.com/Naveshwar2123/Amazon-clone/blob/main/index.html" target="_blank">View Code</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="project-6.png" alt="Weather Dashboard" />
+          <h3>Currency Converter</h3>
+          <p>Real-time currency converter that fetches live exchange rates and allows users to compare values instantly.
+          </p>
+          <div class="tech-stack">
+            <span>JavaScript</span><span>API</span><span>HTML</span><span>CSS</span>
+          </div>
+          <div class="buttons">
+            <a href="https://naveshwar2123.github.io/Currency-Converter/" target="_blank">Live Demo</a>
+            <a href="https://github.com/Naveshwar2123/Currency-Converter/blob/main/index.html" target="_blank">View
+              Code</a>
+          </div>
+        </div>
+        <div class="project-card">
+          <img src="project-2.png" alt="Project 4" />
+          <h3>Calculator</h3>
+          <p>A responsive calculator application with smooth animations and interactive UI effects for basic arithmetic
+            operations.</p>
+          <div class="tech-stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="buttons">
+            <a href="https://naveshwar2123.github.io/Calculator/" target="_blank">Live Demo</a>
+            <a href="https://github.com/Naveshwar2123/Calculator/blob/main/index.html" target="_blank">View Code</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img src="project-3.png" alt="Project 4" />
+          <h3>Weather Forecaster</h3>
+          <p>A weather forecasting web app that shows real-time temperature, weather conditions, humidity, and wind
+            speed for any selected city using live API data.</p>
+          <div class="tech-stack">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="buttons">
+            <a href="https://naveshwar2123.github.io/Weather-Forecaster/" target="_blank">Live Demo</a>
+            <a href="https://github.com/Naveshwar2123/Weather-Forecaster/blob/main/index.html" target="_blank">View
+              Code</a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+    <!-- JAVASCRIPT SECTION -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Atropos JS -->
+    <script src="https://cdn.jsdelivr.net/npm/atropos@2.0.2/atropos.min.js"></script>
+    <!-- GSAP & ScrollTrigger -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Lenis (Smooth Scroll) -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+    <!-- Particles JS -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <script>
+      // ------------------ Particles Initialization ------------------
+      particlesJS("particles-js", {
+        "particles": {
+          "number": { "value": 80, "density": { "enable": true, "value_area": 800 } },
+          "color": { "value": "#ffffff" },
+          "shape": { "type": "circle" },
+          "opacity": { "value": 0.5, "random": true },
+          "size": { "value": 3, "random": true },
+          "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.2, "width": 1 },
+          "move": { "enable": true, "speed": 2, "direction": "none", "random": false, "straight": false, "out_mode": "out", "bounce": false }
+        },
+        "interactivity": {
+          "detect_on": "canvas",
+          "events": {
+            "onhover": { "enable": true, "mode": "repulse" },
+            "onclick": { "enable": true, "mode": "push" },
+            "resize": true
+          }
+        },
+        "retina_detect": true
+      });
+
+      // ------------------ Lenis Smooth Scroll Initialization ------------------
+      const lenis = new Lenis({
+        duration: 1.2,
+        easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        direction: 'vertical',
+        gestureDirection: 'vertical',
+        smooth: true,
+        mouseMultiplier: 1,
+        smoothTouch: false,
+        touchMultiplier: 2,
+      });
+
+      function raf(time) {
+        lenis.raf(time);
+        requestAnimationFrame(raf);
+      }
+
+      requestAnimationFrame(raf);
+
+      // ------------------ Atropos Initialization ------------------
+      const myAtropos = Atropos({
+        el: '.my-atropos',
+        activeOffset: 40,
+        shadowScale: 1.05,
+        rotateXMax: 15,
+        rotateXMax: 15,
+        rotateYMax: 15,
+        shadow: false,
+        highlight: false,
+        onEnter() {
+          // console.log('Enter');
+        },
+        onLeave() {
+          // console.log('Leave');
+        },
+        onRotate(x, y) {
+          // console.log('Rotate', x, y);
+        }
+      });
+
+      // ------------------ GSAP Animations ------------------
+      gsap.registerPlugin(ScrollTrigger);
+
+      // Hero Text Stagger
+      gsap.from(".hero h1, .hero h3, .hero p, .hero .buttons", {
+        y: 50,
+        opacity: 0,
+        duration: 1,
+        stagger: 0.2,
+        ease: "power3.out",
+        delay: 0.5 /* Wait for hero image fadeIn */
+      });
+
+      // About Section Slide Up
+      gsap.from(".about-content", {
+        scrollTrigger: {
+          trigger: ".about-content",
+          start: "top 80%",
+          toggleActions: "play none none reverse"
+        },
+        y: 50,
+        opacity: 0,
+        duration: 1,
+        ease: "power2.out"
+      });
+
+      // Projects Stagger
+      gsap.from(".project-card", {
+        scrollTrigger: {
+          trigger: ".project-grid",
+          start: "top 80%",
+        },
+        y: 50,
+        opacity: 0,
+        duration: 0.8,
+        stagger: 0.2,
+        ease: "back.out(1.7)"
+      });
+
+      // Contact Form Slide In
+      gsap.from(".left-panel", {
+        scrollTrigger: {
+          trigger: ".form-section",
+          start: "top 80%",
+        },
+        x: -50,
+        opacity: 0,
+        duration: 1,
+        ease: "power2.out"
+      });
+
+      gsap.from(".right-panel", {
+        scrollTrigger: {
+          trigger: ".form-section",
+          start: "top 80%",
+        },
+        x: 50,
+        opacity: 0,
+        duration: 1,
+        ease: "power2.out",
+        delay: 0.2
+      });
+
+      // ==================== EMAILJS CONFIGURATION ====================
+      // IMPORTANT: Replace these with your actual EmailJS credentials
+      const EMAILJS_PUBLIC_KEY = 'YOUR_PUBLIC_KEY_HERE';  // Replace with your Public Key from EmailJS
+      const EMAILJS_SERVICE_ID = 'YOUR_SERVICE_ID_HERE';  // Replace with your Service ID
+      const EMAILJS_TEMPLATE_ID = 'YOUR_TEMPLATE_ID_HERE'; // Replace with your Template ID
+
+      // Initialize EmailJS
+      (function () {
+        emailjs.init(EMAILJS_PUBLIC_KEY);
+      })();
+
+      // ------------------ Intro Video Handler ------------------
+      const introVideoOverlay = document.getElementById('introVideoOverlay');
+      const introVideo = document.getElementById('introVideo');
+      const introAudio = document.getElementById('introAudio');
+      const mainContent = document.getElementById('mainContent');
+      const skipIntroBtn = document.getElementById('skipIntroBtn');
+
+      function hideIntroVideo() {
+        // Pause video immediately to stop sound
+        introVideo.pause();
+        introVideo.muted = true; // Ensure it stays muted
+
+        // Stop Audio
+        introAudio.pause();
+        introAudio.currentTime = 0;
+
+        introVideoOverlay.classList.add('hide');
+        setTimeout(() => {
+          mainContent.classList.add('show');
+        }, 500);
+        setTimeout(() => {
+          introVideoOverlay.style.display = 'none';
+        }, 1000);
+      }
+
+      // Skip Button Event
+      skipIntroBtn.addEventListener('click', (e) => {
+        e.stopPropagation(); // Prevent this click from triggering the global 'enable audio' listener
+        hideIntroVideo();
+      });
+
+      // Maintain video length: Hide overlay when video ends
+      introVideo.addEventListener('ended', hideIntroVideo);
+
+      // ------------------ GHOST INTERACTION AUTOPLAY (Strict No-Button Policy) ------------------
+      // Browsers block audio unless the user interacts with a Trusted Gesture (Click, Tap, Key).
+      // Mousemove and Scroll are NOT sufficient.
+
+      function enableAudioByInteraction() {
+        if (introVideoOverlay.classList.contains('hide')) {
+          // If the video is hidden (user skipped), DO NOT enable audio.
+          removeInteractionListeners();
+          return;
+        }
+
+        if (!introVideo.paused && !introVideo.muted) {
+          // Audio is already playing fine, just remove listeners
+          removeInteractionListeners();
+          return;
+        }
+
+        introVideo.muted = false;
+        introVideo.volume = 1.0; // Ensure max volume
+
+        // Try to play both
+        const playVideo = introVideo.play();
+        const playAudio = introAudio.play();
+
+        Promise.all([playVideo, playAudio]).then(() => {
+          console.log("Audio enabled by trusted interaction.");
+          removeInteractionListeners();
+        }).catch(err => {
+          // This should not happen on a trusted event like 'click'
+          console.log("Unmute failed even on interaction:", err);
+        });
+      }
+
+      function removeInteractionListeners() {
+        ['click', 'keydown', 'touchstart'].forEach(event => {
+          document.removeEventListener(event, enableAudioByInteraction);
+        });
+      }
+
+      // Attempt 1: Explicit JS Autoplay
+      // We removed 'autoplay' attribute to have full control here.
+      function startVideoLogic() {
+        introVideo.volume = 1.0; // Force Max Volume
+        introVideo.muted = false; // Start unmuted
+
+        // Try to play video
+        introVideo.play().then(() => {
+          console.log("Video Autoplay Success.");
+          // Try to play audio
+          introAudio.play().then(() => {
+            console.log("Audio Autoplay Success.");
+          }).catch(e => {
+            console.warn("Audio Autoplay blocked, waiting for interaction.", e);
+            // If audio blocked, we might want to mute video too to keep them in sync? 
+            // Or just let video play silent. Let's let video play.
+            // But we need interaction to start audio.
+            addInteractionListeners();
+          });
+
+        }).catch((error) => {
+          console.warn("Autoplay with Sound Blocked. Switching to Muted Fallback.", error);
+
+          // Fallback: Muted Autoplay for Video
+          introVideo.muted = true;
+          introVideo.play().catch(e => console.error("Muted Playback failed:", e));
+
+          // Audio cannot play without interaction if video with sound couldn't.
+          addInteractionListeners();
+        });
+      }
+
+      function addInteractionListeners() {
+        // Attach Global Interaction Listeners to Unmute on First Gesture
+        ['click', 'keydown', 'touchstart'].forEach(event => {
+          document.addEventListener(event, enableAudioByInteraction, { once: true });
+        });
+      }
+
+      // Start logic when video metadata is loaded
+      if (introVideo.readyState >= 1) {
+        startVideoLogic();
+      } else {
+        introVideo.addEventListener('loadedmetadata', startVideoLogic);
+      }
+
+      // Error handling
+      introVideo.addEventListener('error', () => {
+        console.log('Video failed to load, showing content');
+        setTimeout(() => {
+          hideIntroVideo();
+        }, 1000);
+      });
+
+      // ------------------ Smooth Scroll Function ------------------
+      function scrollToSection(sectionId) {
+        const element = document.getElementById(sectionId);
+        if (element) {
+          const headerOffset = 80;
+          const elementPosition = element.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      }
+
+      // ------------------ AOS Animation Initialization ------------------
+      AOS.init({
+        duration: 1000,
+        once: true,
+        offset: 100
+      });
+
+      // ------------------ Skills Progress Animation (triggered by AOS) ------------------
+      // Since AOS handles the visibility, we just need to animate width when visible.
+      // However, AOS adds 'aos-animate' class when element is in view.
+
+      // ------------------ Skills Marquee Progress Bar Initialization ------------------
+      // Since skills are always visible in the marquee (or scrolling), we just fill them up on load
+      document.addEventListener('DOMContentLoaded', () => {
+        const progressBars = document.querySelectorAll('.skill-progress-bar');
+        progressBars.forEach(bar => {
+          bar.style.width = '100%';
+        });
+      });
+
+
+
+      // ------------------ Smooth Scroll Navigation ------------------
+      document.querySelectorAll('nav a').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const targetId = this.getAttribute('href').substring(1);
+          scrollToSection(targetId);
+        });
+      });
+
+      // ------------------ View All Projects Modal ------------------
+      const viewAllBtn = document.getElementById('viewAllBtn');
+      const projectsOverlay = document.getElementById('projectsOverlay');
+      const closeModal = document.getElementById('closeModal');
+
+      viewAllBtn.addEventListener('click', () => {
+        projectsOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      });
+
+      closeModal.addEventListener('click', () => {
+        projectsOverlay.classList.remove('active');
+        document.body.style.overflow = 'auto';
+      });
+
+      projectsOverlay.addEventListener('click', (e) => {
+        if (e.target === projectsOverlay) {
+          projectsOverlay.classList.remove('active');
+          document.body.style.overflow = 'auto';
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && projectsOverlay.classList.contains('active')) {
+          projectsOverlay.classList.remove('active');
+          document.body.style.overflow = 'auto';
+        }
+      });
+    </script>
+    <!-- Variable Proximity Effect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap"
+      rel="stylesheet">
+    <style>
+      .variable-proximity-char {
+        display: inline-block;
+        transition: none;
+        /* Disable CSS transition for smooth JS animation */
+        font-family: 'Roboto Flex', sans-serif;
+        /* Ensure it overrides global Roboto */
+      }
+    </style>
+
+    <script src="variable-proximity.js"></script>
+
+    <!-- Electric Border Effect -->
+    <style>
+      .electric-border-instance {
+        --electric-light-color: #ffffff;
+        /* Fallback */
+        --electric-light-color: oklch(from var(--electric-border-color) l c h);
+        --eb-border-width: 2px;
+        /* removed position: relative locally since class adds it via JS, but good to have safety */
+        /* isolation: isolate; managed by JS component logic if needed, but CSS is safer */
+        isolation: isolate;
+      }
+
+      .eb-svg {
+        position: absolute;
+        width: 0;
+        height: 0;
+        overflow: hidden;
+        pointer-events: none;
+      }
+
+      .eb-layers {
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        z-index: 2;
+      }
+
+      /* Target content needs z-index > eb-layers? 
+       In the provided code, .eb-content had z-index: 1 and layers z-index: 2.
+       This puts the glow ON TOP of content. 
+       Usually we want content on top. 
+       Let's check user request: "A glowing, animated border wrapper."
+       If text is inside, it should probably be legible. 
+       We might need to set z-index of children.
+    */
+      .electric-border-instance>*:not(.eb-layers):not(.eb-svg) {
+        position: relative;
+        z-index: 5;
+      }
+
+      .eb-stroke,
+      .eb-glow-1,
+      .eb-glow-2,
+      .eb-background-glow {
+        position: absolute;
+        inset: 0;
+        border-radius: inherit;
+        pointer-events: none;
+        box-sizing: border-box;
+      }
+
+      .eb-stroke {
+        border: var(--eb-border-width) solid var(--electric-border-color);
+      }
+
+      .eb-glow-1 {
+        border: var(--eb-border-width) solid var(--electric-border-color);
+        /* Fallback */
+        border: var(--eb-border-width) solid oklch(from var(--electric-border-color) l c h / 0.6);
+        opacity: 0.5;
+        filter: blur(calc(0.5px + (var(--eb-border-width) * 0.25)));
+      }
+
+      .eb-glow-2 {
+        border: var(--eb-border-width) solid var(--electric-light-color);
+        opacity: 0.5;
+        filter: blur(calc(2px + (var(--eb-border-width) * 0.5)));
+      }
+
+      .eb-background-glow {
+        z-index: -1;
+        transform: scale(1.08);
+        filter: blur(32px);
+        opacity: 0.3;
+        background: linear-gradient(-30deg, var(--electric-light-color), transparent, var(--electric-border-color));
+      }
+    </style>
+    <script src="electric-border.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+
+
+        // Apply to About Image Container
+        const aboutImg = document.querySelector('.about-image-container');
+        if (aboutImg) {
+          // The image inside has border-radius 20px. 
+          // We should apply it to the container or image?
+          // The container has no size/border in CSS, the image has.
+          // Let's apply to the image itself's wrapper, or wrap the image.
+          // .about-image-container is just a div wrapping img.
+          // Let's target the img directly? No, ElectricBorder appends children. 
+          // Target the container and ensure it fits the image.
+          aboutImg.style.display = 'inline-block';
+          aboutImg.style.borderRadius = '20px'; // Match image
+          new ElectricBorder(aboutImg, {
+            color: '#6f00ff',
+            speed: 1.5,
+            chaos: 0.7
+          });
+        }
+      });
+    </script>
+
+    <!-- Light Rays Effect (Interactive & Offline Compatible) -->
+    <script src="ogl.js"></script>
+    <script>
+      // Unified LightRays Script for Local Compatibility
+      console.log('Unified LightRays script starting...');
+
+      // ------------------------------------------------------------------------
+      // Part 1: LightRays Class Definition
+      // ------------------------------------------------------------------------
+      (function () {
+        // Ensure OGL is available or fail gracefully
+        const { Renderer, Program, Triangle, Mesh } = window.ogl || {};
+        if (!window.ogl) {
+          console.error('OGL not found on window. Ensure ogl.js is loaded before this script.');
+        }
+
+        const DEFAULT_COLOR = '#ffffff';
+
+        const hexToRgb = hex => {
+          let alpha = false,
+            h = hex.slice(hex.startsWith('#') ? 1 : 0);
+          if (h.length === 3) h = [...h].map(x => x + x).join('');
+          else if (h.length === 8) alpha = true;
+          h = parseInt(h, 16);
+          return [
+            (h >>> (alpha ? 24 : 16)) / 255,
+            ((h >>> (alpha ? 16 : 8)) & 0xff) / 255,
+            ((h >>> (alpha ? 8 : 0)) & 0xff) / 255
+          ];
+        };
+
+        const getAnchorAndDir = (origin, w, h) => {
+          const outside = 0.2;
+          switch (origin) {
+            case 'top-left': return { anchor: [0, -outside * h], dir: [0, 1] };
+            case 'top-right': return { anchor: [w, -outside * h], dir: [0, 1] };
+            case 'left': return { anchor: [-outside * w, 0.5 * h], dir: [1, 0] };
+            case 'right': return { anchor: [(1 + outside) * w, 0.5 * h], dir: [-1, 0] };
+            case 'bottom-left': return { anchor: [0, (1 + outside) * h], dir: [0, -1] };
+            case 'bottom-center': return { anchor: [0.5 * w, (1 + outside) * h], dir: [0, -1] };
+            case 'bottom-right': return { anchor: [w, (1 + outside) * h], dir: [0, -1] };
+            case 'top-center': default: return { anchor: [0.5 * w, -outside * h], dir: [0, 1] };
+          }
+        };
+
+        // Expose to window
+        window.LightRays = class LightRays {
+          constructor(container, options = {}) {
+            this.container = container;
+            this.options = {
+              raysOrigin: 'top-center',
+              raysColor: DEFAULT_COLOR,
+              raysSpeed: 1,
+              lightSpread: 1,
+              rayLength: 2,
+              pulsating: false,
+              fadeDistance: 1.0,
+              saturation: 1.0,
+              followMouse: true,
+              mouseInfluence: 0.1,
+              noiseAmount: 0.0,
+              distortion: 0.0,
+              ...options
+            };
+
+            this.mouse = { x: 0.5, y: 0.5 };
+            this.smoothMouse = { x: 0.5, y: 0.5 };
+            this.animationId = null;
+            this.renderer = null;
+            this.mesh = null;
+            this.uniforms = null;
+            this.isVisible = true;
+            this.init();
+          }
+
+          async init() {
+            if (!this.container) return;
+            this.observer = new IntersectionObserver(
+              ([entry]) => {
+                this.isVisible = entry.isIntersecting;
+                if (!this.isVisible && this.animationId) {
+                  cancelAnimationFrame(this.animationId);
+                  this.animationId = null;
+                } else if (this.isVisible && !this.animationId && this.renderer) {
+                  this.animationId = requestAnimationFrame(this.loop.bind(this));
+                }
+              },
+              { threshold: 0.1 }
+            );
+            this.observer.observe(this.container);
+
+            this.renderer = new Renderer({
+              dpr: Math.min(window.devicePixelRatio, 2),
+              alpha: true
+            });
+
+            const gl = this.renderer.gl;
+            gl.canvas.style.width = '100%';
+            gl.canvas.style.height = '100%';
+            gl.canvas.style.display = 'block';
+            this.container.innerHTML = '';
+            this.container.appendChild(gl.canvas);
+
+            const vert = `attribute vec2 position; varying vec2 vUv; void main() { vUv = position * 0.5 + 0.5; gl_Position = vec4(position, 0.0, 1.0); }`;
+            const frag = `precision highp float;
+                uniform float iTime; uniform vec2 iResolution; uniform vec2 rayPos; uniform vec2 rayDir; uniform vec3 raysColor;
+                uniform float raysSpeed; uniform float lightSpread; uniform float rayLength; uniform float pulsating;
+                uniform float fadeDistance; uniform float saturation; uniform vec2 mousePos; uniform float mouseInfluence;
+                uniform float noiseAmount; uniform float distortion;
+                varying vec2 vUv;
+                float noise(vec2 st) { return fract(sin(dot(st.xy, vec2(12.9898,78.233))) * 43758.5453123); }
+                float rayStrength(vec2 raySource, vec2 rayRefDirection, vec2 coord, float seedA, float seedB, float speed) {
+                    vec2 sourceToCoord = coord - raySource; vec2 dirNorm = normalize(sourceToCoord); float cosAngle = dot(dirNorm, rayRefDirection);
+                    float distortedAngle = cosAngle + distortion * sin(iTime * 2.0 + length(sourceToCoord) * 0.01) * 0.2;
+                    float spreadFactor = pow(max(distortedAngle, 0.0), 1.0 / max(lightSpread, 0.001));
+                    float distance = length(sourceToCoord); float maxDistance = iResolution.x * rayLength;
+                    float lengthFalloff = clamp((maxDistance - distance) / maxDistance, 0.0, 1.0);
+                    float fadeFalloff = clamp((iResolution.x * fadeDistance - distance) / (iResolution.x * fadeDistance), 0.5, 1.0);
+                    float pulse = pulsating > 0.5 ? (0.8 + 0.2 * sin(iTime * speed * 3.0)) : 1.0;
+                    float baseStrength = clamp((0.45 + 0.15 * sin(distortedAngle * seedA + iTime * speed)) + (0.3 + 0.2 * cos(-distortedAngle * seedB + iTime * speed)), 0.0, 1.0);
+                    return baseStrength * lengthFalloff * fadeFalloff * spreadFactor * pulse;
+                }
+                void mainImage(out vec4 fragColor, in vec2 fragCoord) {
+                    vec2 coord = vec2(fragCoord.x, iResolution.y - fragCoord.y);
+                    vec2 finalRayDir = rayDir;
+                    if (mouseInfluence > 0.0) {
+                        vec2 mouseScreenPos = mousePos * iResolution.xy;
+                        vec2 mouseDirection = normalize(mouseScreenPos - rayPos);
+                        finalRayDir = normalize(mix(rayDir, mouseDirection, mouseInfluence));
+                    }
+                    vec4 rays1 = vec4(1.0) * rayStrength(rayPos, finalRayDir, coord, 36.2214, 21.11349, 1.5 * raysSpeed);
+                    vec4 rays2 = vec4(1.0) * rayStrength(rayPos, finalRayDir, coord, 22.3991, 18.0234, 1.1 * raysSpeed);
+                    fragColor = rays1 * 0.5 + rays2 * 0.4;
+                    if (noiseAmount > 0.0) { float n = noise(coord * 0.01 + iTime * 0.1); fragColor.rgb *= (1.0 - noiseAmount + noiseAmount * n); }
+                    float brightness = 1.0 - (coord.y / iResolution.y);
+                    fragColor.x *= 0.1 + brightness * 0.8; fragColor.y *= 0.3 + brightness * 0.6; fragColor.z *= 0.5 + brightness * 0.5;
+                    if (saturation != 1.0) { float gray = dot(fragColor.rgb, vec3(0.299, 0.587, 0.114)); fragColor.rgb = mix(vec3(gray), fragColor.rgb, saturation); }
+                    fragColor.rgb *= raysColor;
+                }
+                void main() { vec4 color; mainImage(color, gl_FragCoord.xy); gl_FragColor = color; }`;
+
+            this.uniforms = {
+              iTime: { value: 0 },
+              iResolution: { value: [1, 1] },
+              rayPos: { value: [0, 0] },
+              rayDir: { value: [0, 1] },
+              raysColor: { value: hexToRgb(this.options.raysColor) },
+              raysSpeed: { value: this.options.raysSpeed },
+              lightSpread: { value: this.options.lightSpread },
+              rayLength: { value: this.options.rayLength },
+              pulsating: { value: this.options.pulsating ? 1.0 : 0.0 },
+              fadeDistance: { value: this.options.fadeDistance },
+              saturation: { value: this.options.saturation },
+              mousePos: { value: [0.5, 0.5] },
+              mouseInfluence: { value: this.options.mouseInfluence },
+              noiseAmount: { value: this.options.noiseAmount },
+              distortion: { value: this.options.distortion }
+            };
+
+            const geometry = new Triangle(gl);
+            const program = new Program(gl, { vertex: vert, fragment: frag, uniforms: this.uniforms });
+            this.mesh = new Mesh(gl, { geometry, program });
+
+            this.resizeHandler = this.updatePlacement.bind(this);
+            window.addEventListener('resize', this.resizeHandler);
+            if (this.options.followMouse) {
+              this.mouseHandler = this.handleMouseMove.bind(this);
+              window.addEventListener('mousemove', this.mouseHandler);
+            }
+            this.updatePlacement();
+            this.animationId = requestAnimationFrame(this.loop.bind(this));
+          }
+
+          updatePlacement() {
+            if (!this.container || !this.renderer) return;
+            this.renderer.dpr = Math.min(window.devicePixelRatio, 2);
+            const { clientWidth: wCSS, clientHeight: hCSS } = this.container;
+            this.renderer.setSize(wCSS, hCSS);
+            const dpr = this.renderer.dpr;
+            const w = wCSS * dpr;
+            const h = hCSS * dpr;
+            this.uniforms.iResolution.value = [w, h];
+            const { anchor, dir } = getAnchorAndDir(this.options.raysOrigin, w, h);
+            this.uniforms.rayPos.value = anchor;
+            this.uniforms.rayDir.value = dir;
+          }
+
+          handleMouseMove(e) {
+            if (!this.container) return;
+            const rect = this.container.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width;
+            const y = (e.clientY - rect.top) / rect.height;
+            this.mouse = { x, y };
+          }
+
+          loop(t) {
+            if (!this.renderer || !this.uniforms || !this.mesh) return;
+            this.uniforms.iTime.value = t * 0.001;
+            if (this.options.followMouse && this.options.mouseInfluence > 0.0) {
+              const smoothing = 0.92;
+              this.smoothMouse.x = this.smoothMouse.x * smoothing + this.mouse.x * (1 - smoothing);
+              this.smoothMouse.y = this.smoothMouse.y * smoothing + this.mouse.y * (1 - smoothing);
+              this.uniforms.mousePos.value = [this.smoothMouse.x, this.smoothMouse.y];
+            }
+            this.renderer.render({ scene: this.mesh });
+            this.animationId = requestAnimationFrame(this.loop.bind(this));
+          }
+
+          destroy() {
+            if (this.animationId) cancelAnimationFrame(this.animationId);
+            window.removeEventListener('resize', this.resizeHandler);
+            if (this.mouseHandler) window.removeEventListener('mousemove', this.mouseHandler);
+            if (this.observer) this.observer.disconnect();
+            if (this.renderer && this.renderer.gl && this.renderer.gl.canvas.parentNode) {
+              this.renderer.gl.canvas.parentNode.removeChild(this.renderer.gl.canvas);
+            }
+          }
+        };
+      })();
+
+      // ------------------------------------------------------------------------
+      // Part 2: Initialization Logic
+      // ------------------------------------------------------------------------
+
+      document.addEventListener('DOMContentLoaded', () => {
+        // console.log('DOM Loaded');
+
+        const initEffect = () => {
+          // console.log('Checking window.ogl...');
+          if (!window.ogl) {
+            console.warn('window.ogl is undefined, retrying...');
+            setTimeout(initEffect, 500);
+            return;
+          }
+          // console.log('window.ogl found.');
+
+          const heroSection = document.querySelector('.hero');
+          if (heroSection) {
+            const existing = document.getElementById('hero-waves') || document.getElementById('hero-light-rays');
+            if (existing) existing.remove();
+
+            const rayContainer = document.createElement('div');
+            rayContainer.id = 'hero-light-rays';
+            Object.assign(rayContainer.style, {
+              position: 'absolute', top: '0', left: '0', width: '100%', height: '100%',
+              zIndex: '0',
+              pointerEvents: 'none',
+            });
+            heroSection.insertBefore(rayContainer, heroSection.firstChild);
+
+            try {
+              console.log('Attempting to create LightRays instance...');
+              if (typeof window.LightRays === 'undefined') {
+                throw new Error('window.LightRays is undefined!');
+              }
+              const rays = new window.LightRays(rayContainer, {
+                raysOrigin: 'top-center',
+                raysColor: '#00ffff',
+                raysSpeed: 2.0,
+                lightSpread: 0.8,
+                rayLength: 1.2,
+                followMouse: true,
+                mouseInfluence: 0.5
+              });
+              console.log('LightRays instance created successfully.');
+            } catch (e) {
+              console.error('ERROR creating LightRays:', e);
+            }
+          } else {
+            console.error('ERROR: .hero section not found!');
+          }
+        };
+
+        initEffect();
+      });
+    </script>
+
+    <style>
+      .hero {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero>*:not(#hero-light-rays) {
+        position: relative;
+        z-index: 2;
+      }
+    </style>
+
+    <!-- Service Worker Registration -->
+    <script>
+      // Register Service Worker for PWA
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('sw.js')
+            .then(registration => {
+              console.log('ServiceWorker registered successfully:', registration.scope);
+            })
+            .catch(error => {
+              console.log('ServiceWorker registration failed:', error);
+            });
+        });
+      }
+    </script>
+</body>
+
+</html>
